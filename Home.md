@@ -1,1 +1,17 @@
-Welcome to the Wiki! Please have a look around.
+# kjudge wiki
+
+Welcome to the Wiki!
+
+## Table of Contents
+
+- Installation
+  - [Installation with Docker](./Docker-Installation)
+- Running
+  - [Hosting a Contest](./Hosting-a-Contest)
+  - [Contest types](./Contest-types)
+  - [Problem and Subtasks](./Problem-and-Subtasks)
+    - [Interactive Tasks](./Interactive-Tasks)
+    - [Custom Compilers](./Custom-Compilers)
+    - [Custom diffs](./Custom-diffs)
+  - [Managing Tests](./Managing-Tests)
+  - [Rejudging Submissions](./Rejudging-Submissions)
