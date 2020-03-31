@@ -8,7 +8,7 @@
     - [`--privileged`](#privileged)
     - [`--rm`](#rm)
     - [`--name kjudge`](#name-kjudge)
-    - [`--volume /data`](#volume-data)
+    - [`--volume kjudge:/data`](#volume-kjudgedata)
     - [`-p 8080:80`](#p-808080)
     - [`-e ADMIN_KEY=sample_key`](#e-adminkeysamplekey)
   - [Detached mode: `-d`](#detached-mode--d)
@@ -63,13 +63,13 @@ Replace `sample_key` in the following command with _an actual secret key_, then 
 - For the full version
 
 ```bash
-docker run --privileged --rm --name kjudge --volume /data -p 8080:80 -e ADMIN_KEY=sample_key natsukagami/kjudge:latest
+docker run --privileged --rm --name kjudge --volume kjudge:/data -p 8080:80 -e ADMIN_KEY=sample_key natsukagami/kjudge:latest
 ```
 
 - For the mini version
 
 ```bash
-docker run --privileged --rm --name kjudge --volume /data -p 8080:80 -e ADMIN_KEY=sample_key natsukagami/kjudge:gcc
+docker run --privileged --rm --name kjudge --volume kjudge:/data -p 8080:80 -e ADMIN_KEY=sample_key natsukagami/kjudge:gcc
 ```
 
 Either would start the kjudge system and make it listen on `http://localhost:8080`.
@@ -101,11 +101,11 @@ Gives a name to the container. This is useful later on, when we need to restart 
 
 You can change `kjudge` to any name you want. This is also optional, Docker will give the container a random name (which you can see by running `docker ps`)
 
-#### `--volume /data`
+#### `--volume kjudge:/data`
 
 [Docker docs](https://docs.docker.com/engine/reference/run/#volume-shared-filesystems)
 
-Stores the kjudge database (inside the container's `/data` directory) so that restarting `kjudge` does not reset the entire database.
+Stores the kjudge database (inside the container's `/data` directory) into a Docker-managed volume named `kjudge`, so that restarting `kjudge` does not reset the entire database.
 
 Docker gives you many more options regarding volumes, please read its docs to find out how you can bind `/data` to a directory on your own computer, or give the
 mounted volume a name.
