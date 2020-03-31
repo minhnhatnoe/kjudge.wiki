@@ -1,9 +1,8 @@
-# kjudge wiki
-
 Welcome to the Wiki!
 
 ## Table of Contents
 
+- [Home](./Home)
 - Installation
   - [Installation with Docker](./Docker-Installation)
   - [Building `kjudge` manually](./Building-kjudge-manually)

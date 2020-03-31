@@ -1,18 +1,15 @@
-# Building kjudge manually
-
 So you are one of the bravely ones, who wishes to jump into `master` branch and try out the latest commits.
 Or maybe you are a friendly developer who wishes to try out your fork to make sure it works?
 
 Fear not, here goes all the requirements to build and run kjudge manually!
 
-- [Building kjudge manually](#building-kjudge-manually)
-  - [Requirements](#requirements)
-    - [For building](#for-building)
-    - [For running](#for-running)
-  - [Preparation steps](#preparation-steps)
-  - [Build instructions](#build-instructions)
-    - [Production version](#production-version)
-    - [Development version](#development-version)
+- [Requirements](#requirements)
+  - [For building](#for-building)
+  - [For running](#for-running)
+- [Preparation steps](#preparation-steps)
+- [Build instructions](#build-instructions)
+  - [Production version](#production-version)
+  - [Development version](#development-version)
 
 ## Requirements
 
