@@ -58,6 +58,16 @@ Alternatively, going to `Contests` on the Admin Panel menu also takes you to the
   There are a bit more subtle differences between the two, that will be explained in the [Contest types](./Contest-types) page.
   But in short, **weighted** are more close to **IOI**-style contests, while **unweighted** is closer to **ICPC**-style contests.
 
+- `Scoreboard View Status`: State whether everyone can access the contest scoreboard during   the contest.
+  There are 3 options:
+  - **Public view**: Everyone can access the scoreboard.
+  - **User view**: Anyone who has logged in can access the scoreboard.
+  - **No Scoreboard**: No one can access the scoreboard.
+
+  Two things to note: 
+  - As an admin, you can always access the scoreboard from the Admin Panel.
+  - After the contest ends, everyone can access the scoreboard, no matter the settings.
+
 - `Start Time` and `End Time`: The start and end time of the contest. They must be given in **UTC** time zone, since `kjudge` cannot differentiate between timezones of the contestants versus its own ([time is hard](https://zachholman.com/talk/utc-is-enough-for-everyone-right)). To help you with UTC time differences from your own, the current time in UTC timezone is given below the form.
 
 ## 3. Adding a Problem
@@ -110,10 +120,7 @@ Let's try creating one.
 
 ### Uploading Tests
 
-After creating a test group, click `[show]` on the left of its name to open its test management interface.
-
-![[show] button in test groups table](img/test_group_show.png)
-
+After creating a test group, you will be taken to the test group management page.
 Two forms will open up for test uploading.
 
 ![Test uploading form](img/test_upload.png)
@@ -145,6 +152,8 @@ Tests are sorted alphabetically by name, as you might've guessed.
 - You can also check `Delete all tests` so that the uploaded tests become the only tests. Otherwise, `kjudge` will complain if there is any conflicts in the tests' name.
 
 ### Upload files
+
+Let's come back to the Problem page.
 
 Problems also have accompanying files:
 
