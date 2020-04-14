@@ -5,11 +5,11 @@ This guide will guide you through the process of creating an interactive task in
 - [Create test groups](#create-test-groups)
 - [Prepare checker file](#prepare-checker-file)
 - [Prepare build script](#prepare-build-script)
-- [That's all!](#thats-all)
+- [The end](#the-end)
 
 ## Download sample dataset
 
-This guide uses an interactive problem called simurgh from IOI 2017 to help illustrate the steps of preparing an interactive problem. You can download Simurgh's dataset [here](ioi2017.org/tasks/materials/simurgh.zip).
+This guide uses an interactive problem called **simurgh** from IOI 2017 to help illustrate the steps of preparing an interactive problem. You can download the problem's dataset [here](ioi2017.org/tasks/materials/simurgh.zip).
 
 After downloading and extracting the dataset, the `simurgh` folder will look like this:
 
@@ -25,11 +25,11 @@ In this guide, a problem named `simurgh` is added to the `Weighted contest` to k
 
 ## Create test groups
 
-After creating a new problem, you will need to create test groups and add tests to each test group.
+After creating a new problem, you need to create test groups and add tests to each test group.
 
 Follow the instructions in [Hosting a contest](Hosting-a-contest) to create test groups for the problem.
 
-`simurgh` test groups will look this:
+In this guide, `simurgh` test groups in kjudge will look this:
 
 ![simurgh test groups](img/simurgh_test_groups.png)
 
@@ -61,11 +61,11 @@ A build script must be named `compile_[language].sh` - `language` can be one of 
 
 This guide will illustrate steps of writing a build script for `C++`. Writing a build script for other languages is similar.
 
-In the `simurgh` folder, there is a folder named `grader/cpp`, which contains files `grader.cpp` and `simurgh.h` to compile contestant's solution.
+In the `simurgh` folder, there is a folder named `grader/cpp`, which contains files `grader.cpp` and `simurgh.h` to compile contestant's solution in `C++`.
 
-The `C++` build script for `simurgh` is `g++ -O2 -static grader.cpp code.cc -o code`.
+The `C++` build script for `simurgh` is `g++ -O2 -static grader.cpp code.cc -o code`, which is put into `compile_cc.sh`.
 
-**Note**: in kjudge, contestant's solution will be named `code.[language]` and the compiled binary file will be `code`.
+**Note**: in kjudge, contestant's submitted solution is named `code.[language]` and the compiled binary file is `code`.
 
 After writting the build script, you can upload the build script and other required files (headers, provided libraries, ...) to kjudge:
 
@@ -73,11 +73,11 @@ After writting the build script, you can upload the build script and other requi
 
 ![simurgh build script upload](img/simurgh_build_script_upload.png)
 
-The files need for `simurgh` in kjudge will look like this
+In kjudge, the necessary files to grade `simurgh` will look like this
 
 ![simurgh files](img/simurgh_files.png)
 
-## That's all!
+## The end
 
 To test whether you follow all steps correctly, you can try to submit a `.cpp` code in `simurgh/solution` folder.
 
