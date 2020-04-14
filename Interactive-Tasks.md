@@ -9,7 +9,7 @@ This guide will guide you through the process of creating an interactive task in
 
 ## Download sample dataset
 
-This guide uses an interactive problem called **simurgh** from IOI 2017 to help illustrate the steps of preparing an interactive problem. You can download the problem's dataset [here](ioi2017.org/tasks/materials/simurgh.zip).
+This guide uses an interactive problem called **simurgh** from IOI 2017 to help illustrate the steps of preparing an interactive problem. You can download the problem's dataset [here](http://ioi2017.org/tasks/materials/simurgh.zip).
 
 After downloading and extracting the dataset, the `simurgh` folder will look like this:
 
