@@ -19,7 +19,7 @@ After downloading and extracting the dataset, the `simurgh` folder will look lik
 
 First, you need to add a problem to a contest in kjudge.
 
-In this guide, a problem named `simurgh` is added to the `Weighted contest` to kjudge's [test database](Test-database).
+In this guide, a problem named `simurgh` is added to the `Weighted contest` in kjudge's [test database](Test-database).
 
 ![simurgh create problem](img/simurgh_create_problem.png)
 
