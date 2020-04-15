@@ -29,7 +29,7 @@ After creating a new problem, you need to create test groups and add tests to ea
 
 Follow the instructions in [Hosting a contest](Hosting-a-contest) to create test groups for the problem.
 
-In this guide, `simurgh` test groups in kjudge will look this:
+In this guide, `simurgh` test groups in kjudge will look like this:
 
 ![simurgh test groups](img/simurgh_test_groups.png)
 
@@ -39,17 +39,17 @@ The score of each test group is based on the score for each subtask in the origi
 
 When preparing an interactive task, you need to implement a checker file. 
 
-Kjugde only accepts checker file named `compare` and it follows [CMS's checker style](https://cms.readthedocs.io/en/v1.3/Task%20types.html#standard-task-types).
+Kjudge only accepts checker file named `compare` and it follows [CMS's checker style](https://cms.readthedocs.io/en/v1.3/Task%20types.html#standard-task-types).
 
 In the `simurgh` folder, there is a folder named `checker` which contains all the codes needed for the problem's checker:
 
 ![simurgh checker](img/simurgh_checker.png)
 
-To compile the problem's checker, run `make`, which gives you a file named `checker.exe`. 
+To compile the problem's checker, run `make`, which gives you a binary file named `checker.exe`. 
 
 Note that you need to rename the checker file because kjudge only accepts checker file named `compare`.
 
-After that, you can upload the checker file to kjudge:
+After that, you can upload the checker file in the problem's New File form:
 
 ![simurgh upload checker](img/simurgh_upload_checker.png)
 
@@ -67,7 +67,7 @@ The `C++` build script for `simurgh` is `g++ -O2 -static grader.cpp code.cc -o c
 
 **Note**: in kjudge, contestant's submitted solution is named `code.[language]` and the compiled binary file is `code`.
 
-After writting the build script, you can upload the build script and other required files (headers, provided libraries, ...) to kjudge:
+After writting the build script, you can upload the build script and other required files (headers, provided libraries, ...) in the problem's New File form:
 
 ![simurgh build script](img/simurgh_build_script.png)
 
@@ -85,6 +85,6 @@ To test whether you follow all steps correctly, you can try to submit a `.cpp` c
 
 ![simurgh submit result](img/simurgh_submit_result.png)
 
-You have completed all the steps to create an interactive task in kjuges. It's really simple, right? 
+You have completed all the steps to create an interactive task in kjudge. It's really simple, right? 
 
 Now, you can try to create your own interactive task in kjudge!
