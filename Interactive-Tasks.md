@@ -27,7 +27,7 @@ In this guide, a problem named `simurgh` is added to the `Weighted contest` to k
 
 After creating a new problem, you need to create test groups and add tests to each test group.
 
-Follow the instructions in [Hosting a contest](Hosting-a-contest#user-content-4-add-some-tests) to create test groups for the problem.
+Follow the instructions in [Hosting a contest](./Hosting-a-contest#user-content-4-add-some-tests) to create test groups for the problem.
 
 In this guide, `simurgh` test groups in kjudge will look this:
 
