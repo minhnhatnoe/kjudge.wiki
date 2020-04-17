@@ -49,11 +49,11 @@ To compile `simurgh` checker, you need to submit two files to kjudge: `checker.c
 
 ![simurgh upload checker](img/simurgh_upload_checker.png)
 
-![simurgh upload checker 2](img/simurgh_upload_checker_2.png)
-
 **Note**: you need to rename the checker file because kjudge only accepts checker file named `compare`.
 
-You can compile the checker file directly in kjudge.
+![simurgh upload checker 2](img/simurgh_upload_checker_2.png)
+
+Afer that, you can compile the checker file directly in kjudge.
 
 ![simurgh compile checker](img/simurgh_compile_checker.png)
 
