@@ -45,14 +45,19 @@ In the `simurgh` folder, there is a folder named `checker` which contains all th
 
 ![simurgh checker](img/simurgh_checker.png)
 
-To compile the problem's checker, run `make`, which gives you a binary file named `checker.exe`. 
-
-Note that you need to rename the checker file because kjudge only accepts checker file named `compare`.
-
-After that, you can upload the checker file in the problem's New File form:
+To compile `simurgh` checker, you need to submit two files to kjudge: `checker.cpp` and `testlib.h`.
 
 ![simurgh upload checker](img/simurgh_upload_checker.png)
 
+![simurgh upload checker 2](img/simurgh_upload_checker_2.png)
+
+**Note**: you need to rename the checker file because kjudge only accepts checker file named `compare`.
+
+You can compile the checker file directly in kjudge.
+
+![simurgh compile checker](img/simurgh_compile_checker.png)
+
+![simurgh checker result](img/simurgh_checker_result.png)
 ## Prepare build script
 
 To grade an interactive task, you need to customize a build script for each programming language you want to support.
