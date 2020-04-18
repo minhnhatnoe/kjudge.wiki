@@ -70,7 +70,7 @@ In the `simurgh` folder, there is a folder named `grader/cpp`, which contains fi
 
 The `C++` build script for `simurgh` is `g++ -O2 -static grader.cpp code.cc -o code`, which is put into `compile_cc.sh`.
 
-**Note**: in kjudge, contestant's submitted solution is named `code.[language]` and the compiled binary file is `code`.
+**Note**: in kjudge, contestant's submitted solution is named `code.[language]` and the compiled binary file is `code` or `code.pyc` for python.
 
 After writting the build script, you can upload the build script and other required files (headers, provided libraries, ...) in the problem's New File form:
 
