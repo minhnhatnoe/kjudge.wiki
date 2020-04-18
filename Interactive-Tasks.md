@@ -58,6 +58,9 @@ Afer that, you can compile the checker file directly in kjudge.
 ![simurgh compile checker](img/simurgh_compile_checker.png)
 
 ![simurgh checker result](img/simurgh_checker_result.png)
+
+For more details about writing a custom checker, refer to [CMS's checker style](https://cms.readthedocs.io/en/v1.3/Task%20types.html#standard-task-types) and [Custom diffs](Custom-diffs)
+
 ## Prepare build script
 
 To grade an interactive task, you need to customize a build script for each programming language you want to support.
@@ -81,6 +84,8 @@ After writting the build script, you can upload the build script and other requi
 In kjudge, the necessary files for `simurgh` will look like this:
 
 ![simurgh files](img/simurgh_files.png)
+
+For more details about writing a custom compiler, refer to [Custom Compilers](Custom-Compilers).
 
 ## The end
 
