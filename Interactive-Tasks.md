@@ -1,4 +1,4 @@
-This guide will guide you through the process of creating an interactive task in kjudge!
+This guide will help you go through the process of creating an interactive task in kjudge!
 
 - [Download sample dataset](#download-sample-dataset)
 - [Create problem](#create-problem)
