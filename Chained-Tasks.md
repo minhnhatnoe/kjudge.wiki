@@ -1,4 +1,4 @@
-This guide will help you go through the process of creating a chained problem in kjudge!
+This guide will help you go through the process of creating a chained task in kjudge!
 
 - [Download the sample problem](#download-the-sample-problem)
 - [Add problem to kjudge](#add-problem-to-kjudge)
@@ -9,7 +9,7 @@ This guide will help you go through the process of creating a chained problem in
 
 # Download the sample problem
 
-This guide uses a simple problem called `Broken Bit` to illustrates the process of preparing a chain problem in kjudge.
+This guide uses a simple problem called `Broken Bit` to illustrates the process of preparing a chained task in kjudge.
 
 Given an integer `N <= 10^9`, you need to implement two functions:
 
