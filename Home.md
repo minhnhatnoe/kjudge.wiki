@@ -11,6 +11,7 @@ Welcome to the Wiki!
   - [Contest types](./Contest-types)
   - [Problem and Subtasks](./Problem-and-Subtasks)
     - [Interactive Tasks](./Interactive-Tasks)
+    - [Chained Tasks](./Chained-Tasks)
     - [Custom Compilers](./Custom-Compilers)
     - [Custom diffs](./Custom-diffs)
   - [Managing Tests](./Managing-Tests)
