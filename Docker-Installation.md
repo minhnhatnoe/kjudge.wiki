@@ -5,12 +5,12 @@
 - [Running for the first time](#running-for-the-first-time)
   - [tl;dr: One command deploy](#tldr-one-command-deploy)
   - [Available options](#available-options)
-    - [`--privileged`](#privileged)
-    - [`--rm`](#rm)
-    - [`--name kjudge`](#name-kjudge)
-    - [`--volume kjudge:/data`](#volume-kjudgedata)
-    - [`-p 8080:80`](#p-808080)
-    - [`-e ADMIN_KEY=sample_key`](#e-adminkeysamplekey)
+    - [`--privileged`](#--privileged)
+    - [`--rm`](#--rm)
+    - [`--name kjudge`](#--name-kjudge)
+    - [`--volume kjudge:/data`](#--volume-kjudgedata)
+    - [`-p 8080:80`](#-p-808080)
+    - [`-e ADMIN_KEY=sample_key`](#-e-admin_keysample_key)
   - [Detached mode: `-d`](#detached-mode--d)
 
 ## Requirements
@@ -57,6 +57,8 @@ docker pull natsukagami/kjudge:gcc
 ## Running for the first time
 
 ### tl;dr: One command deploy
+
+**Note:** HTTPS is highly recommended, and the HTTPS setup guide is available [here](./Setting-up-HTTPS).
 
 Replace `sample_key` in the following command with _an actual secret key_, then run it:
 

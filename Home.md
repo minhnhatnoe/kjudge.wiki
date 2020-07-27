@@ -6,6 +6,7 @@ Welcome to the Wiki!
 - Installation
   - [Installation with Docker](./Docker-Installation)
   - [Building `kjudge` manually](./Building-kjudge-manually)
+  - [Setting up HTTPS](./Setting-up-HTTPS)
 - Running
   - [Hosting a Contest](./Hosting-a-Contest)
   - [Contest types](./Contest-types)
