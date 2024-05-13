@@ -5,7 +5,7 @@
 - [Running for the first time](#running-for-the-first-time)
   - [tl;dr: One command deploy](#tldr-one-command-deploy)
   - [Available options](#available-options)
-    - [`--privileged`](#--privileged)
+    - [`--cap-add`](#--cap-add)
     - [`--rm`](#--rm)
     - [`--name kjudge`](#--name-kjudge)
     - [`--volume kjudge:/data`](#--volume-kjudgedata)
@@ -65,13 +65,13 @@ Replace `sample_key` in the following command with _an actual secret key_, then 
 - For the full version
 
 ```bash
-docker run --privileged --rm --name kjudge --volume kjudge:/data -p 8080:80 -e ADMIN_KEY=sample_key natsukagami/kjudge:latest
+docker run --cap-add=CAP_SYS_ADMIN --cap-add=CAP_NET_ADMIN --rm --name kjudge --volume kjudge:/data -p 8080:80 -e ADMIN_KEY=sample_key natsukagami/kjudge:latest
 ```
 
 - For the mini version
 
 ```bash
-docker run --privileged --rm --name kjudge --volume kjudge:/data -p 8080:80 -e ADMIN_KEY=sample_key natsukagami/kjudge:gcc
+docker run --cap-add=CAP_SYS_ADMIN --cap-add=CAP_NET_ADMIN --rm --name kjudge --volume kjudge:/data -p 8080:80 -e ADMIN_KEY=sample_key natsukagami/kjudge:gcc
 ```
 
 Either would start the kjudge system and make it listen on `http://localhost:8080`.
@@ -82,12 +82,15 @@ To understand what each option do, read on.
 
 ### Available options
 
-#### `--privileged`
+#### `--cap-add`
 
 [Docker docs](https://docs.docker.com/engine/reference/run/#runtime-privilege-and-linux-capabilities)
 
-`--privileged` option allows kjudge's [`isolate`](https://github.com/ioi/isolate) sandbox to freely use the Linux `cgroups` feature to limit and
-measure memory usage and CPU time when the contestant's program uses multi-threading.
+`--cap-add` option grants kjudge's [`isolate`](https://github.com/ioi/isolate) sandbox additional Linux capabilities to freely use the Linux `cgroups` feature
+to limit and measure memory usage and CPU time when the contestant's program.
+
+- `CAP_SYS_ADMIN`: Grants remount privilege to remount `/sys/fs/cgroups` as read-write (since Docker mounts Control Groups as read-only).
+- `CAP_NET_ADMIN`: Grants network interface management privilege to create loopback interface for isolated environment.
 
 #### `--rm`
 
