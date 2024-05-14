@@ -92,6 +92,8 @@ to limit and measure memory usage and CPU time when the contestant's program.
 - `CAP_SYS_ADMIN`: Grants remount privilege to remount `/sys/fs/cgroups` as read-write (since Docker mounts Control Groups as read-only).
 - `CAP_NET_ADMIN`: Grants network interface management privilege to create loopback interface for isolated environment.
 
+If you receive errors similar to `[isolate v2 daemon] mount: /sys/fs/cgroup: permission denied.`, use `--privileged` instead of `--cap-add=CAP_XXXX` to grant the container full privileges.
+
 #### `--rm`
 
 [Docker docs](https://docs.docker.com/engine/reference/run/#clean-up---rm)
